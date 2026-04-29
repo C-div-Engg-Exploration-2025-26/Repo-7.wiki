@@ -1,49 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team 07 Project Specifications</title>
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #24292e;
-            padding: 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-        h2 {
-            border-bottom: 1px solid #eaecef;
-            padding-bottom: .3em;
-        }
+        /* This makes it look like a real table */
         table {
-            border-collapse: collapse;
             width: 100%;
-            margin-top: 20px;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            margin: 25px 0;
+            font-size: 0.9em;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
         }
-        th, td {
-            border: 1px solid #dfe2e5;
-            padding: 12px 15px;
+        thead tr {
+            background-color: #009879;
+            color: #ffffff;
             text-align: left;
         }
-        th {
-            background-color: #f6f8fa;
-            font-weight: 600;
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #dddddd;
         }
-        tr:nth-child(even) {
-            background-color: #fbfbfc;
+        tbody tr:nth-of-type(even) {
+            background-color: #f3f3f3;
         }
         .check {
-            color: #28a745;
-            font-weight: bold;
             text-align: center;
+            color: green;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
 
-    <h2>TEAM Number - 07: Project Specifications</h2>
+    <h2 style="font-family: Arial;">TEAM Number - 07</h2>
 
     <table>
         <thead>
@@ -57,12 +46,12 @@
             </tr>
         </thead>
         <tbody>
-            <tr><td>1</td><td>What should be the size of bot?</td><td>Compact (1.5ft × 1ft × 1ft)</td><td></td><td></td><td class="check">✔</td></tr>
-            <tr><td>2</td><td>What should be the weight of the bot?</td><td>Less than 5 kg</td><td></td><td></td><td class="check">✔</td></tr>
+            <tr><td>1</td><td>What should be the size of bot?</td><td>compact( 1.5ft × 1ft × 1ft)</td><td></td><td></td><td class="check">✔</td></tr>
+            <tr><td>2</td><td>What should be the weight of the bot?</td><td>less than 5 kg</td><td></td><td></td><td class="check">✔</td></tr>
             <tr><td>3</td><td>Should the bot climb stairs?</td><td>Yes</td><td></td><td class="check">✔</td><td></td></tr>
             <tr><td>4</td><td>Should it be user friendly?</td><td>Yes</td><td class="check">✔</td><td></td><td></td></tr>
             <tr><td>5</td><td>What should be the overall cost?</td><td>Less than ₹8000</td><td></td><td></td><td class="check">✔</td></tr>
-            <tr><td>6</td><td>Should it work on battery?</td><td>Yes (12V battery)</td><td class="check">✔</td><td></td><td></td></tr>
+            <tr><td>6</td><td>Should it work on battery?</td><td>Yes(12V battery)</td><td class="check">✔</td><td></td><td></td></tr>
             <tr><td>7</td><td>Should it indicate when powered ON?</td><td>Yes</td><td></td><td class="check">✔</td><td></td></tr>
             <tr><td>8</td><td>Should it carry some load?</td><td>Yes</td><td></td><td class="check">✔</td><td></td></tr>
             <tr><td>9</td><td>Should it be portable?</td><td>Yes</td><td class="check">✔</td><td></td><td></td></tr>
