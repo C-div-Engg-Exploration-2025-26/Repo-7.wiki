@@ -1,0 +1,1 @@
+<h2 style="text-align: center; font-family: sans-serif;">Activity 2.1 – Functional Clustering</h2>
