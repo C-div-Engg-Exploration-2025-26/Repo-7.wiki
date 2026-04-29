@@ -261,3 +261,73 @@
   </tbody>
 </table>
 <h3>Activity 02 - FUNCTION TREE</h3>
+<style>
+  .tree-container { font-family: sans-serif; text-align: center; padding: 20px; background-color: #f4f4f4; }
+  .node { 
+    display: inline-block; 
+    padding: 10px; 
+    border: 2px solid #333; 
+    border-radius: 8px; 
+    background-color: #add8e6; 
+    margin: 10px; 
+    min-width: 150px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  }
+  .primary-node { background-color: #d3d3d3; border: 2px solid #555; margin-bottom: 30px; }
+  .branch-container { display: flex; justify-content: space-around; align-items: flex-start; }
+  .column { display: flex; flex-direction: column; align-items: center; width: 24%; }
+  .sub-node { margin-top: 0; margin-bottom: 15px; width: 90%; font-weight: normal; background-color: #e0f2f7; }
+  .arrow { font-size: 18px; color: #555; margin: -5px 0 5px 0; }
+</style>
+
+<div class="tree-container">
+  <h3>Function Tree</h3>
+
+  <div class="node primary-node">
+    Primary Function: Autonomous/Remote <br> Controlled Stair-Climbing Robot
+  </div>
+
+  <div class="branch-container">
+    
+    <div class="column">
+      <div class="node">Mobility System</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Locomotion (Flat ground movement)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Step Climbing (Vertical obstacle traversal)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Terrain Adaptation (Rough surface stability)</div>
+    </div>
+
+    <div class="column">
+      <div class="node">Control & Navigation System</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Remote Command (Joystick/Input)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Obstacle Detection & Mapping</div>
+    </div>
+
+    <div class="column">
+      <div class="node">Frame & Body Structure</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Load Bearing Detection & Mapping</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Component Mounting (Chassis Integrity)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Weight Distribution (Center of gravity management)</div>
+    </div>
+
+    <div class="column">
+      <div class="node">Power & Utility</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Power Supply (12V Distribution)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Energy Management (Battery monitoring)</div>
+      <div class="arrow">↓</div>
+      <div class="node sub-node">Safety Protocol (Emergency stop/Fail-safe)</div>
+    </div>
+
+  </div>
+</div>
