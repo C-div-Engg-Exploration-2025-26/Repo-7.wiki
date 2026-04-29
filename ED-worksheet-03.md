@@ -130,6 +130,154 @@
     </tr>
   </tbody>
 </table>
+<h3>Task 3 – Justification for Scores</h3>
+
+<table border="1" style="width:100%; border-collapse: collapse; font-family: sans-serif;">
+  <thead>
+    <tr style="background-color: #f2f2f2; text-align: center;">
+      <th style="padding: 10px;">Design No</th>
+      <th style="padding: 10px;">Objective</th>
+      <th style="padding: 10px;">Score Allocated</th>
+      <th style="padding: 10px;">Justification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5" style="text-align: center;">1</td>
+      <td>Climb stairs efficiently</td>
+      <td style="text-align: center;">+</td>
+      <td>Good performance in the most critical function.</td>
+    </tr>
+    <tr>
+      <td>Balance</td>
+      <td style="text-align: center;">+</td>
+      <td>Stable while climbing.</td>
+    </tr>
+    <tr>
+      <td>Navigate obstacles</td>
+      <td style="text-align: center;">-</td>
+      <td>Struggles with uneven paths.</td>
+    </tr>
+    <tr>
+      <td>Controlling</td>
+      <td style="text-align: center;">+</td>
+      <td>Easy to operate.</td>
+    </tr>
+    <tr>
+      <td>Carry load</td>
+      <td style="text-align: center;">--</td>
+      <td>Poor load capacity (major drawback).</td>
+    </tr>
+    
+    <tr style="background-color: #fafafa;">
+      <td rowspan="5" style="text-align: center;">2</td>
+      <td>Climb stairs efficiently</td>
+      <td style="text-align: center;">0</td>
+      <td>Datum</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Balance</td>
+      <td style="text-align: center;">0</td>
+      <td>Datum</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Navigate obstacles</td>
+      <td style="text-align: center;">0</td>
+      <td>Datum</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Controlling</td>
+      <td style="text-align: center;">0</td>
+      <td>Datum</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Carry load</td>
+      <td style="text-align: center;">0</td>
+      <td>Datum</td>
+    </tr>
+
+    <tr>
+      <td rowspan="5" style="text-align: center;">3</td>
+      <td>Climb stairs efficiently</td>
+      <td style="text-align: center;">+</td>
+      <td>Excellent performance in key function.</td>
+    </tr>
+    <tr>
+      <td>Balance</td>
+      <td style="text-align: center;">-</td>
+      <td>Very high stability.</td>
+    </tr>
+    <tr>
+      <td>Navigate obstacles</td>
+      <td style="text-align: center;">-</td>
+      <td>Handles obstacles not that well.</td>
+    </tr>
+    <tr>
+      <td>Controlling</td>
+      <td style="text-align: center;">+</td>
+      <td>Good control.</td>
+    </tr>
+    <tr>
+      <td>Carry load</td>
+      <td style="text-align: center;">--</td>
+      <td>Poor load capability.</td>
+    </tr>
+
+    <tr style="background-color: #fafafa;">
+      <td rowspan="5" style="text-align: center;">4</td>
+      <td>Climb stairs efficiently</td>
+      <td style="text-align: center;">++</td>
+      <td>Very stable while moving on stairs.</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Balance</td>
+      <td style="text-align: center;">++</td>
+      <td>Very high stability.</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Navigate obstacles</td>
+      <td style="text-align: center;">+</td>
+      <td>Good adaptability.</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Controlling</td>
+      <td style="text-align: center;">+</td>
+      <td>Easy to operate.</td>
+    </tr>
+    <tr style="background-color: #fafafa;">
+      <td>Carry load</td>
+      <td style="text-align: center;">+</td>
+      <td>Satisfactory load capacity.</td>
+    </tr>
+
+    <tr>
+      <td rowspan="5" style="text-align: center;">5</td>
+      <td>Climb stairs efficiently</td>
+      <td style="text-align: center;">-</td>
+      <td>Below-average core performance.</td>
+    </tr>
+    <tr>
+      <td>Balance</td>
+      <td style="text-align: center;">+</td>
+      <td>Good stability.</td>
+    </tr>
+    <tr>
+      <td>Navigate obstacles</td>
+      <td style="text-align: center;">+</td>
+      <td>Stable.</td>
+    </tr>
+    <tr>
+      <td>Controlling</td>
+      <td style="text-align: center;">+</td>
+      <td>Easy to operate.</td>
+    </tr>
+    <tr>
+      <td>Carry load</td>
+      <td style="text-align: center;">--</td>
+      <td>Very poor load handling.</td>
+    </tr>
+  </tbody>
+</table>
 
 <h3> Task 2 – Design Concepts</h3>
 <h3 class="task-title">Design 1</h3>
