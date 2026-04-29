@@ -5,7 +5,7 @@
 <table>
   <thead>
     <tr>
-      <th colspan="2" class="header-main">Activity 2.2 : Subsystem List</th>
+      <h2 style="text-align: center; font-family: sans-serif;">Activity 2.2 </h2>
     </tr>
     <tr>
       <th class="sl-col">SL. No.</th>
