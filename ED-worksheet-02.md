@@ -261,5 +261,5 @@
   </tbody>
 </table>
 <h3>Activity 02 - FUNCTION TREE</h3>
-<img width="1636" height="1024" alt="0071f45d-7d72-423a-9db3-87de71198e76" src="https://github.com/user-attachments/assets/c021cfbc-d5cf-42e2-9195-5ee7cb6e7754" />
+<img width="2000" height="1024" alt="0071f45d-7d72-423a-9db3-87de71198e76" src="https://github.com/user-attachments/assets/c021cfbc-d5cf-42e2-9195-5ee7cb6e7754" />
 
