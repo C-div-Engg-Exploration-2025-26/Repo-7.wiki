@@ -113,12 +113,6 @@
     </tr>
   </tbody>
 </table>
-<style>
-  table { width: 100%; border-collapse: collapse; font-family: sans-serif; }
-  th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
-  th { background-color: #e6e6e6; }
-  tr:hover { background-color: #f9f9f9; }
-</style>
 
 <h3>Activity - 3 : Morphological Chart</h3>
 
@@ -184,12 +178,7 @@
     </tr>
   </tbody>
 </table>
-<style>
-  table { width: 100%; border-collapse: collapse; font-family: sans-serif; }
-  th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
-  th { background-color: #d1e7dd; } /* Light green header to match image */
-  tr:hover { background-color: #f9f9f9; }
-</style>
+
 
 <h3>CONCEPT DESIGN</h3>
 
