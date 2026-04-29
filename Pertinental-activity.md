@@ -1,0 +1,1 @@
+<h2 style="text-align: center; font-family: sans-serif;">Pertinent Information Collected By Various Sources</h2>
