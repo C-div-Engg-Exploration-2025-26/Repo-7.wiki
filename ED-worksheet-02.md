@@ -120,111 +120,67 @@
   tr:hover { background-color: #f9f9f9; }
 </style>
 
-<h3>Activity 1 - TEAM 07</h3>
+<h3>Activity - 3 : Morphological Chart</h3>
 
 <table>
   <thead>
     <tr>
-      <th>Sl No</th>
-      <th>Functions from User Perspective</th>
-      <th>Functions from Designer Perspective</th>
+      <th>Serial No.</th>
+      <th>Subfunctions</th>
+      <th>Means 1</th>
+      <th>Means 2</th>
+      <th>Means 3</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>1</td>
-      <td>Step Climbing</td>
-      <td>Detect the steps</td>
+      <td>Movement of robot</td>
+      <td>DC motor wheels</td>
+      <td>Track system</td>
+      <td>Leg mechanism</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Stops automatically when detect obstacle</td>
-      <td>Reduction of human effort</td>
+      <td>Step climbing</td>
+      <td>Large diameter wheels</td>
+      <td>Stair-climbing wheel</td>
+      <td>Linkage mechanism</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>Keep load stable while climbing</td>
-      <td>Descend steps</td>
+      <td>Power supply</td>
+      <td>Battery</td>
+      <td>Rechargeable battery pack</td>
+      <td>Adapter supply</td>
     </tr>
     <tr>
       <td>4</td>
-      <td></td>
-      <td>Works for longer time</td>
+      <td>Control system</td>
+      <td>Arduino Controller</td>
+      <td>micro controller (ESP32)</td>
+      <td>Remote control</td>
     </tr>
     <tr>
       <td>5</td>
-      <td></td>
-      <td>Lift front wheels</td>
+      <td>Obstacle detection</td>
+      <td>ultrasonic sensor</td>
+      <td>IR sensor</td>
+      <td>Camera sensor</td>
     </tr>
     <tr>
       <td>6</td>
-      <td></td>
-      <td>Proper sensor integration</td>
+      <td>Frame / body structure</td>
+      <td>foam sheet</td>
+      <td>acrylic sheet</td>
+      <td>Plastic body</td>
     </tr>
     <tr>
       <td>7</td>
-      <td></td>
-      <td>Carry loads or objects</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td></td>
-      <td>Move Forward/Backward</td>
-    </tr>
-    <tr>
-      <td>9</td>
-      <td></td>
-      <td>Maintain Balance</td>
-    </tr>
-    <tr>
-      <td>10</td>
-      <td></td>
-      <td>Autonomous Navigation</td>
-    </tr>
-    <tr>
-      <td>11</td>
-      <td></td>
-      <td>Adjust wheel mechanism</td>
-    </tr>
-    <tr>
-      <td>12</td>
-      <td></td>
-      <td>Adjust climbing speed</td>
-    </tr>
-    <tr>
-      <td>13</td>
-      <td></td>
-      <td>Control motor speed</td>
-    </tr>
-    <tr>
-      <td>14</td>
-      <td></td>
-      <td>Start operation</td>
-    </tr>
-    <tr>
-      <td>15</td>
-      <td></td>
-      <td>Receive user command</td>
-    </tr>
-    <tr>
-      <td>16</td>
-      <td></td>
-      <td>Shut down system safely</td>
-    </tr>
-    <tr>
-      <td>17</td>
-      <td></td>
-      <td>Recover from imbalance</td>
-    </tr>
-    <tr>
-      <td>18</td>
-      <td></td>
-      <td>Prevent slipping</td>
-    </tr>
-    <tr>
-      <td>19</td>
-      <td></td>
-      <td>Lock wheels when stopped</td>
+      <td>Speed control</td>
+      <td>motor driver</td>
+      <td>PWM control</td>
+      <td>variable resistor</td>
     </tr>
   </tbody>
 </table>
