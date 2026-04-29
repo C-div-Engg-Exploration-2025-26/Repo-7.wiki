@@ -57,4 +57,145 @@
       <td class="sub-label">Subsystem 1</td>
       <td class="column-head">Subsystem 2</td>
       <td class="column-head">Subsystem 3</td>
-      <td class="column-head">Subsystem
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+      <td></td>
+      <td class="yes-text">Yes</td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 2</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 3</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td></td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 4</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 5</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 4</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td class="yes-text">Yes</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
