@@ -40,16 +40,6 @@
     </tr>
   </tbody>
 </table>
-<style>
-  table { width: 100%; border-collapse: collapse; font-family: sans-serif; margin-bottom: 20px; }
-  th, td { border: 1px solid #333; padding: 8px; text-align: center; }
-  th { background-color: #e6e6e6; }
-  .criteria { text-align: left; font-weight: bold; background-color: #f2f2f2; }
-  .score-pos { background-color: #a9d08e; } /* Green rows */
-  .score-neg { background-color: #a9d08e; } /* Green rows */
-  .total-row { background-color: #e1b1c2; font-weight: bold; } /* Pink row */
-  .task-title { color: #d35400; font-family: sans-serif; }
-</style>
 
 <h3 class="task-title">Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</h3>
 
