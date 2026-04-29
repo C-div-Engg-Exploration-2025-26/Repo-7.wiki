@@ -1,5 +1,40 @@
-<title>Customer Requirement Questionnaire</title> <style> body{ margin:0; font-family: Arial, sans-serif; background:#f4f4f4; } /* Header */ .header{ background:#2c3e50; color:white; text-align:center; padding:30px; font-size:32px; font-weight:bold; } /* Container */ .container{ width:90%; margin:40px auto; background:white; padding:25px; box-shadow:0 0 10px rgba(0,0,0,0.2); border-radius:6px; } /* Table */ table{ width:100%; border-collapse:collapse; font-size:16px; } th,td{ border:1px solid #ccc; padding:10px; text-align:left; } th{ background:#e6e6e6; } tr:hover{ background:#f9f9f9; } </style>
-Customer Requirement Questionnaire
+<style>
+  table { width: 100%; border-collapse: collapse; font-family: sans-serif; }
+  th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+  th { background-color: #e6e6e6; }
+  tr:hover { background-color: #f9f9f9; }
+</style>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sl No</th>
+      <th>Questions</th>
+      <th>Answers</th>
+      <th>Objective</th>
+      <th>Function</th>
+      <th>Constraint</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>It should be automatic or semiautomatic?</td>
+      <td>Semiautomatic</td>
+      <td>Yes</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>It should be ecofriendly or artificial?</td>
+      <td>Ecofriendly</td>
+      <td>Yes</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
