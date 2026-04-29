@@ -35,3 +35,16 @@
     </tr>
   </tbody>
 </table>
+<table class="interaction-table">
+  <thead>
+    <tr>
+      <th colspan="5" class="main-header">Activity 3 : Interaction Details</th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td class="sub-label">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column
