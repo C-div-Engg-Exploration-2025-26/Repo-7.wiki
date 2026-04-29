@@ -15,35 +15,35 @@
       <td>NAGENDRA</td>
       <td>3^2</td>
       <td>01fe25bcs252@kletech.ac.in</td>
-      <td>6360898369</td>
+      <td>7892982831</td>
     </tr>
     <tr>
       <td>2</td>
       <td>CHANDHAN.A.K</td>
       <td>365</td>
       <td>01fe25bcs255@kletech.ac.in</td>
-      <td>9606213035</td>
+      <td>9113066725</td>
     </tr>
     <tr>
       <td>3</td>
       <td>ARYAN</td>
       <td>354</td>
       <td>01fe25bcs214@kletech.ac.in</td>
-      <td>7348980211</td>
+      <td>8867757791</td>
     </tr>
     <tr>
       <td>4</td>
       <td>AISHWARYA</td>
       <td>305</td>
       <td>01fe25bcs216@kletech.ac.in</td>
-      <td>8296190560</td>
+      <td>8904432988</td>
     </tr>
     <tr>
       <td>5</td>
       <td>SANIKA M</td>
       <td>322</td>
       <td>01fe25bcs172@kletech.ac.in</td>
-      <td>9148604525</td>
+      <td>8310373674</td>
     </tr>
   </tbody>
 </table>
