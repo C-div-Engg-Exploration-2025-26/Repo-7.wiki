@@ -130,31 +130,3 @@
     </tr>
   </tbody>
 </table>
-<style>
-  table { width: 100%; border-collapse: collapse; font-family: sans-serif; margin-bottom: 20px; }
-  th, td { border: 1px solid #333; padding: 8px; text-align: center; }
-  th { background-color: #e6e6e6; }
-  .criteria { text-align: left; font-weight: bold; background-color: #f2f2f2; }
-  .task-title { color: #d35400; font-family: sans-serif; }
-  .design-num { font-weight: bold; background-color: #f9f9f9; }
-</style>
-
-<h3 class="task-title">Task 3: Justification for Pugh Chart Scores</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th style="width: 10%;">Design No</th>
-      <th style="width: 20%;">Objective</th>
-      <th style="width: 10%;">Score</th>
-      <th>Justification Statement</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td class="design-num">Design 4</td>
-      <td class="criteria">climb stairs efficiently</td>
-      <td>++</td>
-      <td>Advanced tread geometry and high-torque motors allow for effortless vertical traversal compared to other models.</td>
-    </tr>
-    <tr>
