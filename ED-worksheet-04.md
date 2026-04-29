@@ -35,167 +35,159 @@
     </tr>
   </tbody>
 </table>
-<style>
-  .interaction-table { width: 100%; border-collapse: collapse; font-family: sans-serif; margin-bottom: 30px; font-size: 13px; }
-  .interaction-table th, .interaction-table td { border: 1px solid #333; padding: 6px; text-align: center; }
-  .main-header { background-color: #dbb374; font-weight: bold; font-size: 16px; }
-  .sub-label { color: #cc0000; font-weight: bold; text-align: left; background-color: #f2f2f2; width: 15%; }
-  .column-head { background-color: #e6e6e6; font-weight: bold; width: 21%; }
-  .row-type { text-align: left; font-weight: bold; padding-left: 10px; background-color: #ffffff; }
-  .yes-text { font-weight: bold; color: #2e7d32; } /* Dark green "Yes" for better readability */
-</style>
+<h3>Activity 3: Interaction Details</h3>
 
-<table class="interaction-table">
-  <thead>
-    <tr>
-      <th colspan="5" class="main-header">Activity 3 : Interaction Details</th>
-    </tr>
-  </thead>
-  
-  <tbody>
-    <tr>
-      <td class="sub-label">Subsystem 1</td>
-      <td class="column-head">Subsystem 2</td>
-      <td class="column-head">Subsystem 3</td>
-      <td class="column-head">Subsystem 4</td>
-      <td class="column-head">Subsystem 5</td>
-    </tr>
-    <tr>
-      <td class="row-type">Spatial</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-    </tr>
-    <tr>
-      <td class="row-type">Data</td>
-      <td></td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td class="row-type">Material</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-      <td></td>
-      <td class="yes-text">Yes</td>
-    </tr>
+<table border="1" style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="color: red; text-align: left;">Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 3</th>
+    <th>Subsystem 4</th>
+    <th>Subsystem 5</th>
+  </tr>
+  <tr>
+    <td><b>Spatial</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><b>Material</b></td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>No</td>
+    <td>Yes</td>
+  </tr>
+</table>
 
-    <tr>
-      <td class="sub-label">Subsystem 2</td>
-      <td class="column-head">Subsystem 1</td>
-      <td class="column-head">Subsystem 3</td>
-      <td class="column-head">Subsystem 4</td>
-      <td class="column-head">Subsystem 5</td>
-    </tr>
-    <tr>
-      <td class="row-type">Spatial</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-    </tr>
-    <tr>
-      <td class="row-type">Data</td>
-      <td></td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td class="row-type">Material</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-    </tr>
+<table border="1" style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="color: red; text-align: left;">Subsystem 2</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 3</th>
+    <th>Subsystem 4</th>
+    <th>Subsystem 5</th>
+  </tr>
+  <tr>
+    <td><b>Spatial</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><b>Material</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+</table>
 
-    <tr>
-      <td class="sub-label">Subsystem 3</td>
-      <td class="column-head">Subsystem 1</td>
-      <td class="column-head">Subsystem 2</td>
-      <td class="column-head">Subsystem 4</td>
-      <td class="column-head">Subsystem 5</td>
-    </tr>
-    <tr>
-      <td class="row-type">Spatial</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-    </tr>
-    <tr>
-      <td class="row-type">Data</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td class="row-type">Material</td>
-      <td></td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-      <td></td>
-    </tr>
+<table border="1" style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="color: red; text-align: left;">Subsystem 3</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 4</th>
+    <th>Subsystem 5</th>
+  </tr>
+  <tr>
+    <td><b>Spatial</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><b>Material</b></td>
+    <td>No</td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>No</td>
+  </tr>
+</table>
 
-    <tr>
-      <td class="sub-label">Subsystem 4</td>
-      <td class="column-head">Subsystem 1</td>
-      <td class="column-head">Subsystem 2</td>
-      <td class="column-head">Subsystem 3</td>
-      <td class="column-head">Subsystem 5</td>
-    </tr>
-    <tr>
-      <td class="row-type">Spatial</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-    </tr>
-    <tr>
-      <td class="row-type">Data</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td class="row-type">Material</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-      <td></td>
-    </tr>
+<table border="1" style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="color: red; text-align: left;">Subsystem 4</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 3</th>
+    <th>Subsystem 5</th>
+  </tr>
+  <tr>
+    <td><b>Spatial</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>No</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><b>Material</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+    <td>No</td>
+  </tr>
+</table>
 
-    <tr>
-      <td class="sub-label">Subsystem 5</td>
-      <td class="column-head">Subsystem 1</td>
-      <td class="column-head">Subsystem 2</td>
-      <td class="column-head">Subsystem 3</td>
-      <td class="column-head">Subsystem 4</td>
-    </tr>
-    <tr>
-      <td class="row-type">Spatial</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-    </tr>
-    <tr>
-      <td class="row-type">Data</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td class="row-type">Material</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td class="yes-text">Yes</td>
-      <td></td>
-    </tr>
-  </tbody>
+<table border="1" style="width:100%; border-collapse: collapse;">
+  <tr style="background-color: #f2f2f2;">
+    <th style="color: red; text-align: left;">Subsystem 5</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 3</th>
+    <th>Subsystem 4</th>
+  </tr>
+  <tr>
+    <td><b>Spatial</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>No</td>
+    <td>No</td>
+    <td>No</td>
+    <td>No</td>
+  </tr>
+  <tr>
+    <td><b>Material</b></td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>No</td>
+  </tr>
 </table>
