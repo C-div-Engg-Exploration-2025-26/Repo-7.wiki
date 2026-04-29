@@ -35,6 +35,16 @@
     </tr>
   </tbody>
 </table>
+<style>
+  .interaction-table { width: 100%; border-collapse: collapse; font-family: sans-serif; margin-bottom: 30px; font-size: 13px; }
+  .interaction-table th, .interaction-table td { border: 1px solid #333; padding: 4px; text-align: center; }
+  .main-header { background-color: #dbb374; font-weight: bold; font-size: 16px; }
+  .sub-label { color: #cc0000; font-weight: bold; text-align: left; background-color: #f2f2f2; width: 15%; }
+  .column-head { background-color: #e6e6e6; font-weight: bold; width: 21%; }
+  .row-type { text-align: left; font-weight: bold; padding-left: 10px; background-color: #ffffff; }
+  .check { font-weight: bold; font-size: 16px; }
+</style>
+
 <table class="interaction-table">
   <thead>
     <tr>
@@ -47,4 +57,145 @@
       <td class="sub-label">Subsystem 1</td>
       <td class="column-head">Subsystem 2</td>
       <td class="column-head">Subsystem 3</td>
-      <td class="column
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="check">✓</td>
+      <td></td>
+      <td></td>
+      <td class="check">✓</td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 2</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td class="check">✓</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 3</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 4</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td></td>
+      <td class="check">✓</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 4</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 5</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td class="check">✓</td>
+      <td></td>
+      <td class="check">✓</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td class="sub-label">Subsystem 5</td>
+      <td class="column-head">Subsystem 1</td>
+      <td class="column-head">Subsystem 2</td>
+      <td class="column-head">Subsystem 3</td>
+      <td class="column-head">Subsystem 4</td>
+    </tr>
+    <tr>
+      <td class="row-type">Spatial</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+    </tr>
+    <tr>
+      <td class="row-type">Data</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="row-type">Material</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td class="check">✓</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
