@@ -133,3 +133,5 @@
 
 <h3> Task 2 – Design Concepts</h3>
 <h3 class="task-title">Design 1</h3>
+<img width="1184" height="1599" alt="df12dbe7-b865-4df5-855d-51fbdbcea95a" src="https://github.com/user-attachments/assets/38e75577-c1fa-443e-ab9c-db3ec4f5efe1" />
+
