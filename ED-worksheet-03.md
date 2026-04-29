@@ -40,3 +40,103 @@
     </tr>
   </tbody>
 </table>
+<style>
+  table { width: 100%; border-collapse: collapse; font-family: sans-serif; margin-bottom: 20px; }
+  th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+  th { background-color: #e6e6e6; }
+  .criteria { text-align: left; font-weight: bold; background-color: #f2f2f2; }
+  .score-pos { background-color: #a9d08e; } /* Green rows */
+  .score-neg { background-color: #a9d08e; } /* Green rows */
+  .total-row { background-color: #e1b1c2; font-weight: bold; } /* Pink row */
+  .task-title { color: #d35400; font-family: sans-serif; }
+</style>
+
+<h3 class="task-title">Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width: 20%;">Criteria</th>
+      <th style="width: 10%;">Weights</th>
+      <th>Design 1</th>
+      <th>Design 2</th>
+      <th>Design 3</th>
+      <th>Design 4</th>
+      <th>Design 5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="criteria">climb stairs efficiently</td>
+      <td>9</td>
+      <td>+</td>
+      <td>0</td>
+      <td>+</td>
+      <td>++</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td class="criteria">balance</td>
+      <td>8</td>
+      <td>+</td>
+      <td>0</td>
+      <td>-</td>
+      <td>++</td>
+      <td>+</td>
+    </tr>
+    <tr>
+      <td class="criteria">navigate obstacles</td>
+      <td>7</td>
+      <td>-</td>
+      <td>0</td>
+      <td>-</td>
+      <td>+</td>
+      <td>+</td>
+    </tr>
+    <tr>
+      <td class="criteria">controlling</td>
+      <td>8</td>
+      <td>+</td>
+      <td>0</td>
+      <td>+</td>
+      <td>+</td>
+      <td>+</td>
+    </tr>
+    <tr>
+      <td class="criteria">carry load</td>
+      <td>7</td>
+      <td>--</td>
+      <td>0</td>
+      <td>--</td>
+      <td>+</td>
+      <td>--</td>
+    </tr>
+    <tr class="score-pos">
+      <td class="criteria">Score(+)</td>
+      <td></td>
+      <td>3+</td>
+      <td>0</td>
+      <td>2+</td>
+      <td>7+</td>
+      <td>3+</td>
+    </tr>
+    <tr class="score-neg">
+      <td class="criteria">Score (-)</td>
+      <td></td>
+      <td>3-</td>
+      <td>0</td>
+      <td>4-</td>
+      <td>0</td>
+      <td>3-</td>
+    </tr>
+    <tr class="total-row">
+      <td class="criteria">Total</td>
+      <td></td>
+      <td>0</td>
+      <td>0</td>
+      <td>2-</td>
+      <td>7+</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
