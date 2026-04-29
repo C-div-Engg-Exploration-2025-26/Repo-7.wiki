@@ -134,4 +134,11 @@
 <h3> Task 2 – Design Concepts</h3>
 <h3 class="task-title">Design 1</h3>
 <img width="1184" height="1599" alt="df12dbe7-b865-4df5-855d-51fbdbcea95a" src="https://github.com/user-attachments/assets/38e75577-c1fa-443e-ab9c-db3ec4f5efe1" />
-
+<h3 class="task-title">Design 2</h3>
+<img width="1600" height="1175" alt="d758c842-1ea6-450b-9075-394f0002eed6" src="https://github.com/user-attachments/assets/9770c2d6-8c63-4b20-8226-9b20f53780fa" />
+<h3 class="task-title">Design 3</h3>
+<img width="1600" height="1148" alt="8f1d32bc-3a73-4a5e-b4a3-5a5f0288882a" src="https://github.com/user-attachments/assets/34737d0d-7516-4071-967d-ddf60fcdb25b" />
+<h3 class="task-title">Design 4</h3>
+<img width="1600" height="1171" alt="c50d7ae9-1ff1-4ae4-90df-c89e0af946a9" src="https://github.com/user-attachments/assets/80415883-ced7-4fbf-9a9b-8b22992f5c71" />
+<h3 class="task-title">Design 5</h3>
+<img width="1161" height="1600" alt="ee9bc43d-1432-4bfe-b59d-1a026c8038fd" src="https://github.com/user-attachments/assets/1dc8e478-3bf2-4bc0-9f0b-453024a53f32" />
