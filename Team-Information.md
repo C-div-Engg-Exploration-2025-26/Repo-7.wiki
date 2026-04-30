@@ -35,7 +35,7 @@
       <td>4</td>
       <td>AISHWARYA</td>
       <td>305</td>
-      <td>01fe25bcs216@kletech.ac.in</td>
+      <td>01fe25bcs185@kletech.ac.in</td>
       <td>8904432988</td>
     </tr>
     <tr>
