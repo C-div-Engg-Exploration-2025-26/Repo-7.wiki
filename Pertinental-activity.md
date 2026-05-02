@@ -6,15 +6,17 @@
     body {
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         padding: 20px;
+        background-color: #f4f7f9;
     }
     table {
         width: 100%;
         border-collapse: collapse;
-        background-color: #cfe2f3; /* Main light blue background */
+        background-color: #cfe2f3; /* Main light blue background from image_bee07f.jpg */
         border: 2px solid #3c78d8;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     }
     th {
-        background-color: #a4c2f4; /* Header blue from image_bee07f.jpg */
+        background-color: #a4c2f4; /* Header blue */
         color: #000;
         font-weight: bold;
         padding: 15px;
@@ -28,7 +30,7 @@
         color: #000;
         font-size: 14px;
     }
-    /* Alternating row colors to match the image */
+    /* Alternating row colors to match image_bee07f.jpg */
     tr:nth-child(even) {
         background-color: #b4c7e7; 
     }
@@ -40,12 +42,13 @@
     }
     a:hover {
         color: #003399;
+        text-decoration: none;
     }
 </style>
 </head>
 <body>
 
-<h2>Robot Mechanism & Working Principle</h2>
+<h2 style="color: #3c78d8;">Robot Mechanism & Working Principle Analysis</h2>
 
 <table>
   <thead>
@@ -53,7 +56,7 @@
       <th style="width: 5%;">Sl. No</th>
       <th style="width: 25%;">Components / Parts Used</th>
       <th style="width: 40%;">Mechanism / Working Principle Identified</th>
-      <th style="width: 30%;">Links</th>
+      <th style="width: 30%;">Links (Opens in New Tab)</th>
     </tr>
   </thead>
   <tbody>
