@@ -1,5 +1,5 @@
-*[[0.6.Virtual Implementation]]
- *[[6.1 2D Sketches]]
+#[[0.6.Virtual Implementation]]
+ ##[[6.1 2D Sketches]]
 <img width="1074" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 17 (2)" src="https://github.com/user-attachments/assets/32c1f214-f12a-431f-b357-6923ac995c5f" />
 
 
