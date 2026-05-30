@@ -1,8 +1,8 @@
-6.1 2D Sketches of all parts
+6.1 2D Sketches of all parts[text](url)
 
 <img width="1074" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 17 (2)" src="https://github.com/user-attachments/assets/32c1f214-f12a-431f-b357-6923ac995c5f" />
 
-
+[text](url)
 <img width="1078" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 17 (1)" src="https://github.com/user-attachments/assets/6e200440-5361-42a2-8a66-80ebe4899314" />
 
 
@@ -11,8 +11,8 @@
 
 <img width="1089" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 18" src="https://github.com/user-attachments/assets/f53b23aa-69d9-4fb3-8c14-01e9c2fa6da7" />
 
+3D Modeling[text](url)
 
-3D Modeling
 <img width="802" height="556" alt="Screenshot 2026-04-28 143519" src="https://github.com/user-attachments/assets/c39ca08b-093a-434c-acb9-9cb5bb6b92b7" />
 
 <img width="523" height="529" alt="Screenshot 2026-04-28 143504" src="https://github.com/user-attachments/assets/983eec69-14fe-4919-9824-a2a9ade75b69" />
