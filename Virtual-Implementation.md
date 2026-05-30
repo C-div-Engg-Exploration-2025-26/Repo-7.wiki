@@ -42,18 +42,18 @@
 <img width="1478" height="688" alt="Screenshot 2026-04-28 142822" src="https://github.com/user-attachments/assets/c923f715-c8ea-47f5-915f-d7025d4e5386" />
 
 
-Assembly
+## Assembly
 
 <img width="1080" height="599" alt="WhatsApp Image 2026-05-30 at 16 33 44" src="https://github.com/user-attachments/assets/c4ed24da-acbf-4c0f-aa4a-3daaad104345" />
 
 
-Flow chat
+## Flow chat
 
 <img width="291" height="455" alt="Screenshot 2026-05-30 170507" src="https://github.com/user-attachments/assets/eaface70-c7a7-4f5f-8277-a55d86fe3700" />
 
 
 
-circuit diagram
+## circuit diagram
 
 <img width="896" height="251" alt="WhatsApp Image 2026-05-30 at 16 44 25" src="https://github.com/user-attachments/assets/315cdd77-9b87-4fc1-8662-72e90ebf5f26" />
 
