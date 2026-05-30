@@ -1,5 +1,5 @@
 *[[0.6.Virtual Implementation]]
-*[[6.1 2D Sketches]]
+ *[[6.1 2D Sketches]]
 <img width="1074" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 17 (2)" src="https://github.com/user-attachments/assets/32c1f214-f12a-431f-b357-6923ac995c5f" />
 
 
@@ -11,7 +11,7 @@
 
 <img width="1089" height="1600" alt="WhatsApp Image 2026-05-06 at 12 27 18" src="https://github.com/user-attachments/assets/f53b23aa-69d9-4fb3-8c14-01e9c2fa6da7" />
 
-*[[6.2 3D Modeling]]
+ *[[6.2 3D Modeling]]
 
 <img width="802" height="556" alt="Screenshot 2026-04-28 143519" src="https://github.com/user-attachments/assets/c39ca08b-093a-434c-acb9-9cb5bb6b92b7" />
 
